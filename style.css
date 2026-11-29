@@ -79,14 +79,6 @@ button {
   flex: 0 0 52px;
 }
 
-.logo > img {
-  display: block;
-  object-fit: contain;
-  width: 52px;
-  height: 52px;
-  flex: 0 0 52px;
-}
-
 .logo h2 {
   font-size: clamp(1.4rem, 2vw, 2rem);
 }
